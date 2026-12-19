@@ -2,7 +2,8 @@
 
 Research clipping as a business: collect public videos about clipping, turn them
 into transcripts, and summarise what they say about platforms, payouts, tools
-and risks. See [FINDINGS.md](FINDINGS.md) for what the data shows so far.
+and risks. Start with [PLAYBOOK.md](PLAYBOOK.md) (what 40 transcribed videos
+actually say) and [FINDINGS.md](FINDINGS.md) (rates, tools, courses).
 
 | File | What it does | Where it runs |
 |---|---|---|
@@ -10,8 +11,11 @@ and risks. See [FINDINGS.md](FINDINGS.md) for what the data shows so far.
 | `transcribe.py` | Turns videos into transcripts (subtitles first, local Whisper second); optional still frames. Takes the CSV or any list of URLs, including Instagram and Facebook Reels | Your own computer |
 | `analyze.py` | Writes `data/report.md` from the CSV and any transcripts | Anywhere |
 | `setup.ps1` | Windows check: Python, the two packages, ffmpeg, then a 20-video test | Windows |
+| `import_fc.py` | Imports a Firecrawl job export of YouTube transcripts into `data/transcripts` (how the first 40 were added) | Anywhere |
+| `data/transcripts/` | 40 full transcripts plus `index.jsonl` | |
+| `data/notes/` | Fact sheets extracted from the transcripts, with source ids | |
 | `data/clips.csv` | 1,569 videos and Shorts already collected | |
-| `data/report.md` | Report on those, from titles only | |
+| `data/report.md` | Report on those: titles for all, transcripts for 40 | |
 | `data/campaigns_snapshot.csv` | Ten live Content Rewards campaigns with rates and budgets, 2026-12-19 | |
 
 ## Run it (Windows PowerShell, from this folder)
@@ -70,13 +74,19 @@ FINDINGS.md before doing this in bulk.
 | `--min-views N` | 0 | Skip videos with fewer views |
 | `--pages N` | 4 | Most result pages read per search phrase |
 | `--delay S` | 1.0 | Seconds between requests |
-| `--out FILE` | `data/clips.csv` | Output CSV; an existing file is added to |
+| `--out FILE` | `import_fc.py` | Imports a Firecrawl job export of YouTube transcripts into `data/transcripts` (how the first 40 were added) | Anywhere |
+| `data/transcripts/` | 40 full transcripts plus `index.jsonl` | |
+| `data/notes/` | Fact sheets extracted from the transcripts, with source ids | |
+| `data/clips.csv` | Output CSV; an existing file is added to |
 
 `transcribe.py`
 
 | Option | Default | Meaning |
 |---|---|---|
-| `--in FILE` | `data/clips.csv` | CSV to work through, most-viewed first |
+| `--in FILE` | `import_fc.py` | Imports a Firecrawl job export of YouTube transcripts into `data/transcripts` (how the first 40 were added) | Anywhere |
+| `data/transcripts/` | 40 full transcripts plus `index.jsonl` | |
+| `data/notes/` | Fact sheets extracted from the transcripts, with source ids | |
+| `data/clips.csv` | CSV to work through, most-viewed first |
 | `--urls FILE` | none | Use a list of URLs instead of the CSV |
 | `--limit N` | 0 (all) | Stop after N new transcripts |
 | `--whisper-model NAME` | small | tiny, base, small, medium or large-v3 |

@@ -36,8 +36,8 @@ or by selling clipping to creators and brands for a retainer.
 ## 2. What 1,569 YouTube videos about clipping show
 
 `data/clips.csv` holds 1,569 videos and Shorts from 52 searches, and
-`data/report.md` is the full analysis. **It is based on titles only**: no
-transcripts yet (see section 5).
+`data/report.md` is the full analysis. The counts below are from titles; `PLAYBOOK.md` covers what the 40
+transcribed videos actually say.
 
 - **Whop is the default.** It is named in 154 titles, Content Rewards in 93,
   Vyro in 58. Nothing else comes close.
@@ -117,9 +117,11 @@ sources above cover the same ground.
 
 ## 7. Not done yet
 
-- **No transcripts.** YouTube blocks per-video requests from this cloud server,
-  so `transcribe.py` has only been tested on sample subtitle text, not on a live
-  download or a real Whisper run. It has to run on your PC.
+- **Transcripts cover 40 of 1,569 videos.** They came through the connected
+  Firecrawl service at 5 credits each (200 credits). `PLAYBOOK.md` is built from
+  them. The other 1,529 are not transcribed.
+- **`transcribe.py` is still untested on live video.** It is the free route for
+  your own PC; the 40 here did not use it.
 - **No Instagram or Facebook data.**
 - **Content Rewards sign-up** is still unfinished (no code arrived by email).
 - **No clip has been produced or posted.** Nothing here has earned money.
