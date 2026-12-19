@@ -14,70 +14,72 @@ Views and ages come from YouTube search results. Ages are rounded by YouTube ("3
 
 ## What the videos say about the business
 
-Based on titles plus 40 full transcripts (of 1569 videos).
+Based on titles plus 182 full transcripts (of 1569 videos).
 
 ### Where the money comes from (paying platforms)
 
 | Platform | Videos mentioning | Share | Median views of those | Example (from the most-viewed one) |
 |---|---|---|---|---|
-| Whop | 155 | 10% | 13.0K | ...How To Actually Make Money with Whop Clipping - It's Simple Beginners are making thous... |
-| Content Rewards | 110 | 7% | 2.9K | ...to make money online in 2025. You see, with WP's content rewards program, creators will pay you good money to clip... |
-| Vyro | 58 | 4% | 1.5K | ...ziest Way to Earn Money Online in 2026 / Mr Beast VYRO Clipping Method अगर आप YouTube पर वीडियोस अपलोड... |
-| Discord servers | 11 | 1% | 253.0K | ...you need help withdrawing, you can just go to the Discord in description. I'll link it and basically you ca... |
-| Kick / streamer programs | 11 | 1% | 8.9K | ...e on a video, click the campaign, you could go to Kick if it's a YouTube video link. What you want to do... |
-| Prime Oracles | 1 | 0% | 1.5K | ...Full Clipping Course For Beginners (Whop/Prime Oracles) 2026... |
-| Fiverr / Upwork | 1 | 0% | 418.3K | ...ontent rewards, you can hire on Indeed, LinkedIn, Upwork. But once you start hiring people, you start to r... |
+| Whop | 161 | 10% | 12.2K | ...How To Actually Make Money with Whop Clipping - It's Simple Beginners are making thous... |
+| Content Rewards | 151 | 10% | 4.8K | ...to make money online in 2025. You see, with WP's content rewards program, creators will pay you good money to clip... |
+| Vyro | 59 | 4% | 1.5K | ...ziest Way to Earn Money Online in 2026 / Mr Beast VYRO Clipping Method अगर आप YouTube पर वीडियोस अपलोड... |
+| Discord servers | 42 | 3% | 65.5K | ...you need help withdrawing, you can just go to the Discord in description. I'll link it and basically you ca... |
+| Kick / streamer programs | 24 | 2% | 17.0K | ...e on a video, click the campaign, you could go to Kick if it's a YouTube video link. What you want to do... |
+| Prime Oracles | 3 | 0% | 247 | ...Full Clipping Course For Beginners (Whop/Prime Oracles) 2026... |
+| Fiverr / Upwork | 2 | 0% | 254.7K | ...ontent rewards, you can hire on Indeed, LinkedIn, Upwork. But once you start hiring people, you start to r... |
 
 ### Where clips get posted
 
 | Platform | Videos mentioning | Share | Median views of those | Example (from the most-viewed one) |
 |---|---|---|---|---|
-| YouTube Shorts | 291 | 19% | 1.5K | ...How we shoot amazing videos #shorts Best tutorials by Tiktok Family... |
-| TikTok | 154 | 10% | 27.7K | ...My capcut editing steps🍞 #fyp #tiktok #recommended #popular #bread... |
-| Instagram / Reels | 109 | 7% | 10.0K | ...3 CapCut Video Editing Tips for Viral 🔥 Shorts & Reels #capcut... |
-| Facebook | 20 | 1% | 1.0K | ...multimillion pesos in earnings. I'm monetized on Facebook, YouTube, TikTok and I've also helped thousands o... |
-| X / Twitter | 5 | 0% | 361.4K | ...rhasil untuk dipublikasikan. Kalian bisa share di Twitter, di Facebook, WhatsApp, dan lain sebagainya. Kemu... |
-| Snapchat | 1 | 0% | 154.9K | ...el since he was a 15-year-old kid making money on Snapchat. But yeah, they have teamed up and created a pret... |
+| YouTube Shorts | 347 | 22% | 3.4K | ...How we shoot amazing videos #shorts Best tutorials by Tiktok Family... |
+| TikTok | 253 | 16% | 34.4K | ...My capcut editing steps🍞 #fyp #tiktok #recommended #popular #bread... |
+| Instagram / Reels | 214 | 14% | 27.2K | ...3 CapCut Video Editing Tips for Viral 🔥 Shorts & Reels #capcut... |
+| Facebook | 40 | 3% | 24.4K | ...multimillion pesos in earnings. I'm monetized on Facebook, YouTube, TikTok and I've also helped thousands o... |
+| X / Twitter | 22 | 1% | 33.8K | ...rhasil untuk dipublikasikan. Kalian bisa share di Twitter, di Facebook, WhatsApp, dan lain sebagainya. Kemu... |
+| Snapchat | 7 | 0% | 68.4K | ...el since he was a 15-year-old kid making money on Snapchat. But yeah, they have teamed up and created a pret... |
 
 ### Tools mentioned
 
 | Tool | Videos mentioning | Share | Median views of those | Example (from the most-viewed one) |
 |---|---|---|---|---|
-| OpusClip | 84 | 5% | 4.2K | ...he fun part. Head over to this AI platform called Opus Clip. You see, when Opus Clip came out, some people th... |
-| Claude | 75 | 5% | 4.8K | ...w I Make $24,937/mo Posting YouTube Shorts (Using Claude AI)... |
-| CapCut | 54 | 3% | 240.7K | ...My capcut editing steps🍞 #fyp #tiktok #recommended #popular... |
+| OpusClip | 101 | 6% | 6.4K | ...he fun part. Head over to this AI platform called Opus Clip. You see, when Opus Clip came out, some people th... |
+| Captions / subtitles | 94 | 6% | 51.6K | ...to spend even more hours in cap codes just to add captions to them. Don't get me wrong, I'm not lazy. I'm ju... |
+| Claude | 88 | 6% | 5.8K | ...w I Make $24,937/mo Posting YouTube Shorts (Using Claude AI)... |
+| CapCut | 85 | 5% | 99.7K | ...My capcut editing steps🍞 #fyp #tiktok #recommended #popular... |
 | n8n / Make / Zapier | 52 | 3% | 2.1K | ...Master 80% of n8n in 36 Minutes... |
-| Captions / subtitles | 23 | 1% | 251.9K | ...to spend even more hours in cap codes just to add captions to them. Don't get me wrong, I'm not lazy. I'm ju... |
-| Klap | 9 | 1% | 3.2K | ...How to Make $500/day by Clipping (Klap vs Opusclip) Clippers are making literally thousa... |
-| ChatGPT | 9 | 1% | 371.2K | ...Create YouTube Shorts With AI #chatgpt #canva... |
-| Premiere Pro | 5 | 0% | 194.5K | ...How to Edit Short Form Content Video in Premiere Pro... |
-| DaVinci Resolve | 3 | 0% | 364.0K | ...Tiktok edit in DaVinci Resolve (Tutorial)... |
-| Submagic | 3 | 0% | 19.0K | ...pping Tool to Make Money? Opus Clip vs Chop AI vs Submagic... |
-| Vizard | 2 | 0% | 522 | ...ok & Instagram Clips Automatically with AI (n8n + Vizard AI Tutorial)... |
-| Gemini | 2 | 0% | 51.1K | ...Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥... |
-| Schedulers (Metricool, Buffer, Later) | 2 | 0% | 50.3K | ...RIP Blotato & Buffer! FREE social media post scheduling API - n8n auto... |
-| Descript | 1 | 0% | 154.9K | ...ah. What what software is that? >> Definitely not Descript or something like that. 11 Labs. [laughter] Yeah.... |
-| yt-dlp / downloaders | 1 | 0% | 371.2K | ...s video. So, I use a Chrome extension here called video downloader. And you can see I can download the video. I woul... |
+| ChatGPT | 15 | 1% | 98.2K | ...Create YouTube Shorts With AI #chatgpt #canva... |
+| Premiere Pro | 14 | 1% | 98.7K | ...How to Edit Short Form Content Video in Premiere Pro... |
+| Klap | 11 | 1% | 29.0K | ...How to Make $500/day by Clipping (Klap vs Opusclip) Clippers are making literally thousa... |
+| Vizard | 9 | 1% | 38.3K | ...an't really use them on social media. Compared to Vizard is that you can turn off the watermark and it is... |
+| DaVinci Resolve | 8 | 1% | 77.1K | ...Tiktok edit in DaVinci Resolve (Tutorial)... |
+| Submagic | 6 | 0% | 21.3K | ...pping Tool to Make Money? Opus Clip vs Chop AI vs Submagic So, one of the hottest side hustles of this year... |
+| Gemini | 6 | 0% | 17.2K | ...Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥... |
+| yt-dlp / downloaders | 4 | 0% | 116.1K | ...s video. So, I use a Chrome extension here called video downloader. And you can see I can download the video. I woul... |
+| Schedulers (Metricool, Buffer, Later) | 4 | 0% | 50.3K | ...till manually post like 20 a day, and you can use Metricool, which is a platform for multi-channel posting, b... |
+| Descript | 2 | 0% | 98.7K | ...ah. What what software is that? >> Definitely not Descript or something like that. 11 Labs. [laughter] Yeah.... |
+| VEED | 1 | 0% | 100.5K | ...his. And you'd be right. Tools like Opus Clip and Veed can chop a podcast into clips automatically, but... |
+| ElevenLabs | 1 | 0% | 117 | ...The tools were super simple. CapCut for editing, Eleven Labs for the voice over, and even the free version is... |
 
 ### Risks and complaints mentioned
 
 | Risk | Videos mentioning | Share | Median views of those | Example (from the most-viewed one) |
 |---|---|---|---|---|
-| Copyright | 39 | 2% | 21.0K | ...Huge Copyright Strike Situation... |
-| Bans / suspensions | 33 | 2% | 710 | ...he most difficult one. I've had a lot of accounts banned on Instagram because I haven't like really thorou... |
-| Views rejected / not counted | 29 | 2% | 1.4K | ...eed to follow them exactly or your reel might get rejected even if it goes viral. But for this campaign, the... |
-| Strikes / takedowns | 22 | 1% | 2.6K | ...Huge Copyright Strike Situation... |
-| Scam | 15 | 1% | 5.7K | ...ce of content. That's fishy to me, kind of like a scam. Because what these platforms aren't telling you... |
-| Shadowban / low reach | 6 | 0% | 14.6K | ...00% sure that the accounts are fine. They are not shadowbanned. Nothing is wrong with the accounts. Let me sho... |
+| Views rejected / not counted | 54 | 3% | 1.4K | ...eed to follow them exactly or your reel might get rejected even if it goes viral. But for this campaign, the... |
+| Bans / suspensions | 49 | 3% | 777 | ...he most difficult one. I've had a lot of accounts banned on Instagram because I haven't like really thorou... |
+| Copyright | 47 | 3% | 24.4K | ...Huge Copyright Strike Situation... |
+| Strikes / takedowns | 31 | 2% | 11.9K | ...Huge Copyright Strike Situation... |
+| Scam | 29 | 2% | 2.0K | ...ce of content. That's fishy to me, kind of like a scam. Because what these platforms aren't telling you... |
+| Shadowban / low reach | 15 | 1% | 28.0K | ...00% sure that the accounts are fine. They are not shadowbanned. Nothing is wrong with the accounts. Let me sho... |
+| Botted or fake views | 12 | 1% | 48.2K | ...least 10 seconds long. Must be in English. And no view botting or anything like that. So, that sounds easy e... |
+| Not paid / late payout | 8 | 1% | 41.5K | ...if we actually got paid by him. And also, here we didn't get paid. It's still in review, which should not be the ca... |
+| Budget ran out | 8 | 1% | 762 | ...views wise, the income stops. If a campaign runs out of budget, you need to find a new one and start making the... |
+| Saturation / competition | 7 | 0% | 78.0K | ...How many clippers are already clipping it? Is it saturated? Check the videos which have gone viral previou... |
 | Fair use | 4 | 0% | 352.2K | ...Fair Use - Copyright on YouTube... |
-| Botted or fake views | 3 | 0% | 295.5K | ...least 10 seconds long. Must be in English. And no view botting or anything like that. So, that sounds easy e... |
-| Not paid / late payout | 3 | 0% | 196.8K | ...if we actually got paid by him. And also, here we didn't get paid. It's still in review, which should not be the ca... |
-| Budget ran out | 3 | 0% | 147.8K | ...views wise, the income stops. If a campaign runs out of budget, you need to find a new one and start making the... |
-| Saturation / competition | 1 | 0% | 196.8K | ...How many clippers are already clipping it? Is it saturated? Check the videos which have gone viral previou... |
 
 ### Pay-per-view rates claimed
 
-34 mentions in 29 videos. Per 1,000 views: lowest $0.40, median $2.00, highest $60.00.
+140 mentions in 70 videos. Per 1,000 views: lowest $0.35, median $2.00, highest $60.00.
 
 | Per 1K views | Video views | What was said | Link |
 |---|---|---|---|
@@ -97,16 +99,16 @@ Based on titles plus 40 full transcripts (of 1569 videos).
 | $2.00 | 155.8K | ...ews. Realistically, it's more like the one that has one platform pays $2 per thousand views and the one that has three platforms essentially pays $6 per,000 view... | https://www.youtube.com/watch?v=sGSzqVQxjuw |
 | $2.00 | 147.8K | ...all know it, most campaigns, they pay anywhere between $0.50 to maybe $2 per 1,000 views. If you're lucky, you might get like a $3 per 1,000 view campaign, bu... | https://www.youtube.com/watch?v=Ab_bbDEjlDc |
 | $1.00 | 145.3K | ...00,000 views on TikTok or Instagram and the payment rate, aka RPM, is $1 per 1,000 views, I would make $100 from those 100k views. Simple as that. Clipping [m... | https://www.youtube.com/watch?v=YR5WI2jtfmI |
-| $2.00 | 1.3K | ...#clipping #sidehustle People get paid to clip videos: the real math ($2 per 1,000 views)... | https://www.youtube.com/shorts/EKMsUySypnY |
-| $3.00 | 1.0K | ...How I Get Paid Clipping Myron ($3 per 1,000 Views)... | https://www.youtube.com/shorts/7Y8g7am4xRk |
-| $1.00 | 1.0K | ...~$1 per 1,000 views? What a clipping campaign is #shorts... | https://www.youtube.com/shorts/pvDhOI93KZQ |
-| $1.00 | 383 | ...Clipping pays $1 per 1,000 views. Sell digital products... | https://www.youtube.com/shorts/TOp7YCML894 |
+| $6.00 | 142.6K | ...d each one sets its own reward rate, usually somewhere between $1 and $6 per 1,000 views, depending on how competitive that specific campaign is. The first th... | https://www.youtube.com/watch?v=eaYPT1Remus |
+| $5.00 | 142.6K | ...he pay structure here varies by campaign, running anywhere from $1 to $5 per 1,000 views. And here's the part that actually matters. It tracks TikTok, Reels,... | https://www.youtube.com/watch?v=eaYPT1Remus |
+| $2.00 | 140.3K | ...right? Every campaign pays anywhere between 50 cents maybe up to like $2 per thousand views, but you can never actually figure out how much you're going to take... | https://www.youtube.com/watch?v=wwy3mJPsvIk |
+| $2.00 | 140.3K | ...ion of what is actually advertised in those RPMs of 50 cents to maybe $2 per 1,000 views because all those views that are under that threshold are completely... | https://www.youtube.com/watch?v=wwy3mJPsvIk |
 
 ### Income claimed
 
 **These are claims made by people who often sell courses or earn referral fees. None are verified.**
 
-95 mentions in 65 videos. Converted to a month: lowest $15, median $10.0K, highest $2.6M.
+216 mentions in 95 videos. Converted to a month: lowest $12, median $6.0K, highest $2.6M.
 
 | Per month (converted) | Video views | What was said | Link |
 |---|---|---|---|
