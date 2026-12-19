@@ -14,118 +14,127 @@ Views and ages come from YouTube search results. Ages are rounded by YouTube ("3
 
 ## What the videos say about the business
 
-**Based on titles only (1569 videos). No transcripts yet: run `transcribe.py` on your own computer and re-run this report for what is actually said in the videos.**
+Based on titles plus 40 full transcripts (of 1569 videos).
 
 ### Where the money comes from (paying platforms)
 
 | Platform | Videos mentioning | Share | Median views of those | Example (from the most-viewed one) |
 |---|---|---|---|---|
-| Whop | 154 | 10% | 12.8K | ...How To Actually Make Money with Whop Clipping - It's Simple... |
-| Content Rewards | 93 | 6% | 1.7K | ...Whop content reward... |
-| Vyro | 58 | 4% | 1.5K | ...ziest Way to Earn Money Online in 2026 / Mr Beast VYRO Clipping Method... |
-| Kick / streamer programs | 9 | 1% | 4.7K | ...pers ACTUALLY Make (Crazy) / #adinross #clippers #kick #streamer #fyp... |
+| Whop | 155 | 10% | 13.0K | ...How To Actually Make Money with Whop Clipping - It's Simple Beginners are making thous... |
+| Content Rewards | 110 | 7% | 2.9K | ...to make money online in 2025. You see, with WP's content rewards program, creators will pay you good money to clip... |
+| Vyro | 58 | 4% | 1.5K | ...ziest Way to Earn Money Online in 2026 / Mr Beast VYRO Clipping Method अगर आप YouTube पर वीडियोस अपलोड... |
+| Discord servers | 11 | 1% | 253.0K | ...you need help withdrawing, you can just go to the Discord in description. I'll link it and basically you ca... |
+| Kick / streamer programs | 11 | 1% | 8.9K | ...e on a video, click the campaign, you could go to Kick if it's a YouTube video link. What you want to do... |
 | Prime Oracles | 1 | 0% | 1.5K | ...Full Clipping Course For Beginners (Whop/Prime Oracles) 2026... |
-| Discord servers | 1 | 0% | 54 | ...I Tried Clipping on Discord for 24 Hours (Real Payout Proof)... |
+| Fiverr / Upwork | 1 | 0% | 418.3K | ...ontent rewards, you can hire on Indeed, LinkedIn, Upwork. But once you start hiring people, you start to r... |
 
 ### Where clips get posted
 
 | Platform | Videos mentioning | Share | Median views of those | Example (from the most-viewed one) |
 |---|---|---|---|---|
-| YouTube Shorts | 275 | 18% | 999 | ...How we shoot amazing videos #shorts Best tutorials by Tiktok Family... |
-| TikTok | 125 | 8% | 6.9K | ...My capcut editing steps🍞 #fyp #tiktok #recommended #popular #bread... |
-| Instagram / Reels | 78 | 5% | 1.1K | ...3 CapCut Video Editing Tips for Viral 🔥 Shorts & Reels #capcut... |
-| Facebook | 13 | 1% | 68 | ...Money Online in Nigeria clipping viral videos on Facebook with my smartphone in 2026... |
-| X / Twitter | 1 | 0% | 393.8K | ...Small X / Twitter Accounts: Do THIS and the Algorithm Will LOVE You... |
+| YouTube Shorts | 291 | 19% | 1.5K | ...How we shoot amazing videos #shorts Best tutorials by Tiktok Family... |
+| TikTok | 154 | 10% | 27.7K | ...My capcut editing steps🍞 #fyp #tiktok #recommended #popular #bread... |
+| Instagram / Reels | 109 | 7% | 10.0K | ...3 CapCut Video Editing Tips for Viral 🔥 Shorts & Reels #capcut... |
+| Facebook | 20 | 1% | 1.0K | ...multimillion pesos in earnings. I'm monetized on Facebook, YouTube, TikTok and I've also helped thousands o... |
+| X / Twitter | 5 | 0% | 361.4K | ...rhasil untuk dipublikasikan. Kalian bisa share di Twitter, di Facebook, WhatsApp, dan lain sebagainya. Kemu... |
+| Snapchat | 1 | 0% | 154.9K | ...el since he was a 15-year-old kid making money on Snapchat. But yeah, they have teamed up and created a pret... |
 
 ### Tools mentioned
 
 | Tool | Videos mentioning | Share | Median views of those | Example (from the most-viewed one) |
 |---|---|---|---|---|
-| OpusClip | 81 | 5% | 3.8K | ...ce: Suno AI, ChatGPT, Perplexity, Lovable, Manus, Opus Clip & more... |
+| OpusClip | 84 | 5% | 4.2K | ...he fun part. Head over to this AI platform called Opus Clip. You see, when Opus Clip came out, some people th... |
 | Claude | 75 | 5% | 4.8K | ...w I Make $24,937/mo Posting YouTube Shorts (Using Claude AI)... |
+| CapCut | 54 | 3% | 240.7K | ...My capcut editing steps🍞 #fyp #tiktok #recommended #popular... |
 | n8n / Make / Zapier | 52 | 3% | 2.1K | ...Master 80% of n8n in 36 Minutes... |
-| CapCut | 37 | 2% | 109.0K | ...My capcut editing steps🍞 #fyp #tiktok #recommended #popular... |
-| Klap | 9 | 1% | 3.2K | ...How to Make $500/day by Clipping (Klap vs Opusclip)... |
-| ChatGPT | 5 | 0% | 485.9K | ...Create YouTube Shorts With AI #chatgpt #canva... |
+| Captions / subtitles | 23 | 1% | 251.9K | ...to spend even more hours in cap codes just to add captions to them. Don't get me wrong, I'm not lazy. I'm ju... |
+| Klap | 9 | 1% | 3.2K | ...How to Make $500/day by Clipping (Klap vs Opusclip) Clippers are making literally thousa... |
+| ChatGPT | 9 | 1% | 371.2K | ...Create YouTube Shorts With AI #chatgpt #canva... |
+| Premiere Pro | 5 | 0% | 194.5K | ...How to Edit Short Form Content Video in Premiere Pro... |
 | DaVinci Resolve | 3 | 0% | 364.0K | ...Tiktok edit in DaVinci Resolve (Tutorial)... |
 | Submagic | 3 | 0% | 19.0K | ...pping Tool to Make Money? Opus Clip vs Chop AI vs Submagic... |
-| Captions / subtitles | 3 | 0% | 3.1K | ...N8n Automation to make video captions using whisper and ffmpeg... |
-| Premiere Pro | 2 | 0% | 1.5M | ...How to Edit Short Form Content Video in Premiere Pro... |
 | Vizard | 2 | 0% | 522 | ...ok & Instagram Clips Automatically with AI (n8n + Vizard AI Tutorial)... |
 | Gemini | 2 | 0% | 51.1K | ...Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥... |
 | Schedulers (Metricool, Buffer, Later) | 2 | 0% | 50.3K | ...RIP Blotato & Buffer! FREE social media post scheduling API - n8n auto... |
+| Descript | 1 | 0% | 154.9K | ...ah. What what software is that? >> Definitely not Descript or something like that. 11 Labs. [laughter] Yeah.... |
+| yt-dlp / downloaders | 1 | 0% | 371.2K | ...s video. So, I use a Chrome extension here called video downloader. And you can see I can download the video. I woul... |
 
 ### Risks and complaints mentioned
 
 | Risk | Videos mentioning | Share | Median views of those | Example (from the most-viewed one) |
 |---|---|---|---|---|
-| Copyright | 37 | 2% | 11.9K | ...Huge Copyright Strike Situation... |
-| Bans / suspensions | 27 | 2% | 555 | ...How to avoid getting banned from tiktok clipping... #tiktok #tiktokclipping #... |
-| Strikes / takedowns | 19 | 1% | 1.4K | ...Huge Copyright Strike Situation... |
-| Views rejected / not counted | 17 | 1% | 64 | ...Why Your Content Rewards Clips Get Rejected! (How to Approve Rejected Videos)... |
-| Scam | 13 | 1% | 3.4K | ..."How to Go Viral" Videos are Scams... |
-| Shadowban / low reach | 4 | 0% | 889 | ...o warmup your TikTok/instagram account to not get shadowbanned... |
+| Copyright | 39 | 2% | 21.0K | ...Huge Copyright Strike Situation... |
+| Bans / suspensions | 33 | 2% | 710 | ...he most difficult one. I've had a lot of accounts banned on Instagram because I haven't like really thorou... |
+| Views rejected / not counted | 29 | 2% | 1.4K | ...eed to follow them exactly or your reel might get rejected even if it goes viral. But for this campaign, the... |
+| Strikes / takedowns | 22 | 1% | 2.6K | ...Huge Copyright Strike Situation... |
+| Scam | 15 | 1% | 5.7K | ...ce of content. That's fishy to me, kind of like a scam. Because what these platforms aren't telling you... |
+| Shadowban / low reach | 6 | 0% | 14.6K | ...00% sure that the accounts are fine. They are not shadowbanned. Nothing is wrong with the accounts. Let me sho... |
 | Fair use | 4 | 0% | 352.2K | ...Fair Use - Copyright on YouTube... |
-| Budget ran out | 1 | 0% | 8 | ...What Happens When a Clipping Campaign's Budget Runs Out? #shorts... |
+| Botted or fake views | 3 | 0% | 295.5K | ...least 10 seconds long. Must be in English. And no view botting or anything like that. So, that sounds easy e... |
+| Not paid / late payout | 3 | 0% | 196.8K | ...if we actually got paid by him. And also, here we didn't get paid. It's still in review, which should not be the ca... |
+| Budget ran out | 3 | 0% | 147.8K | ...views wise, the income stops. If a campaign runs out of budget, you need to find a new one and start making the... |
+| Saturation / competition | 1 | 0% | 196.8K | ...How many clippers are already clipping it? Is it saturated? Check the videos which have gone viral previou... |
 
 ### Pay-per-view rates claimed
 
-18 mentions in 18 videos. Per 1,000 views: lowest $1.00, median $1.18, highest $15.00.
+34 mentions in 29 videos. Per 1,000 views: lowest $0.40, median $2.00, highest $60.00.
 
 | Per 1K views | Video views | What was said | Link |
 |---|---|---|---|
+| $2.00 | 2.0M | .... So, my first example is the perfect campaign for beginners. It pays $2 per thousand views. And if you look at the leaderboard and sorted by the past 24 hours,... | https://www.youtube.com/watch?v=sTvsM0ej4Eg |
+| $50.00 | 1.0M | ...through the music thing, but now I get to upload this video and earn $50 per thousand views on it. This is insane. So yeah, I'm going to be submitting this video... | https://www.youtube.com/watch?v=eRp5bKpha7c |
+| $10.00 | 666.7K | ...brands, or streamers launch campaigns and pay anywhere from 1 to even $10 per thousand views for you to make content for them. This isn't a YouTube Shorts 30 cent... | https://www.youtube.com/watch?v=o_i3MscQJ70 |
+| $2.00 | 666.7K | ...e literally says it on the campaign. This one, for example, is paying $2 per thousand views, whilst this one is paying four. And I've also even seen campaigns th... | https://www.youtube.com/watch?v=o_i3MscQJ70 |
+| $2.00 | 361.4K | ...ng to get paid to 60 cents per 1k views. Or for example, this song is $2 per 1k views. It's that simple. Now, to sum everything up, I highly recommend you... | https://www.youtube.com/watch?v=H-QUdBMihUk |
+| $3.00 | 225.9K | ...ght here, I could clip this from this person, and I actually got paid $3 per thousand views, which is quite a lot. But the issue is it's maxed at $3,000. So if I... | https://www.youtube.com/watch?v=IunLg0FY5hY |
+| $60.00 | 225.9K | ..., we have this campaign going on from Emma Chamberlain. She is paying $60 per thousand views. It's not that much, but let's use this as an example. So, we join th... | https://www.youtube.com/watch?v=IunLg0FY5hY |
+| $20.00 | 223.9K | ...clipping platform that pays creators anywhere from $1 all the way to $20 for every thousand views you get? And in this video, I'm going to show you exactly what happen... | https://www.youtube.com/watch?v=zSqDLvxKB24 |
+| $0.40 | 196.8K | ...shot at a second life. Let's clip for Tony Robbins where we can make $400 per 1 million views. Let's get into it. The rules are simple. We can only use videos from... | https://www.youtube.com/watch?v=S81meXbQ-OY |
+| $1.00 | 169.1K | ...current campaigns and found this Aniba video game store campaign with $1 per 1,000 views CPM. The budget is $3,000. The campaign is still far from filling up.... | https://www.youtube.com/watch?v=h8lEg7OpXAE |
+| $1.00 | 155.8K | ...heir Twitch live stream might set up a campaign where they pay people $1 per thousand views to clip up their stream and post it on social media for them so that... | https://www.youtube.com/watch?v=sGSzqVQxjuw |
+| $3.00 | 155.8K | ...give the total budget for the campaign, give the reward, so let's say $3 per thousand views, set a minimum or a maximum payout per video. Select all the eligible... | https://www.youtube.com/watch?v=sGSzqVQxjuw |
+| $2.00 | 155.8K | ...here will literally just pay you $5 for every video you make and then $2 per thousand views on top of that. The second thing I'd look for is what platforms are s... | https://www.youtube.com/watch?v=sGSzqVQxjuw |
+| $2.00 | 155.8K | ...ews. Realistically, it's more like the one that has one platform pays $2 per thousand views and the one that has three platforms essentially pays $6 per,000 view... | https://www.youtube.com/watch?v=sGSzqVQxjuw |
+| $2.00 | 147.8K | ...all know it, most campaigns, they pay anywhere between $0.50 to maybe $2 per 1,000 views. If you're lucky, you might get like a $3 per 1,000 view campaign, bu... | https://www.youtube.com/watch?v=Ab_bbDEjlDc |
+| $1.00 | 145.3K | ...00,000 views on TikTok or Instagram and the payment rate, aka RPM, is $1 per 1,000 views, I would make $100 from those 100k views. Simple as that. Clipping [m... | https://www.youtube.com/watch?v=YR5WI2jtfmI |
 | $2.00 | 1.3K | ...#clipping #sidehustle People get paid to clip videos: the real math ($2 per 1,000 views)... | https://www.youtube.com/shorts/EKMsUySypnY |
 | $3.00 | 1.0K | ...How I Get Paid Clipping Myron ($3 per 1,000 Views)... | https://www.youtube.com/shorts/7Y8g7am4xRk |
 | $1.00 | 1.0K | ...~$1 per 1,000 views? What a clipping campaign is #shorts... | https://www.youtube.com/shorts/pvDhOI93KZQ |
 | $1.00 | 383 | ...Clipping pays $1 per 1,000 views. Sell digital products... | https://www.youtube.com/shorts/TOp7YCML894 |
-| $2.00 | 341 | ...Day 2: Clipping pays $2 per 1,000 views – worth it? (€100 → €1M challenge)... | https://www.youtube.com/shorts/j8D5rxB4zR0 |
-| $15.00 | 134 | ...$1 vs $15 per 1,000 Views: Clipping vs UGC on Content Rewards... | https://www.youtube.com/shorts/dqe8MlmIVc8 |
-| $1.00 | 111 | ...Clipping campaigns advertise $1 per 1,000 views. On average, they pay 66 cents... | https://www.youtube.com/shorts/iy335P18oUo |
-| $1.00 | 75 | ...Start a Clipping Business: Earn $1 per 1,000 Views 💰... | https://www.youtube.com/shorts/0XRbr2QqdAA |
-| $1.00 | 68 | ...Clipping Pays $1 Per 1,000 Views. I Did the Math... | https://www.youtube.com/watch?v=MAxuY4fuEKc |
-| $1.00 | 44 | ...Get Paid $1 per 1,000 Views Clipping GTA 6 Streams With AI (2026)... | https://www.youtube.com/shorts/VDO2WTsMMow |
-| $1.00 | 31 | ...Clipping Pays $1 per 1,000 Views. Here's the Real Math #shorts... | https://www.youtube.com/shorts/RJOV7OkqGBQ |
-| $2.00 | 31 | ...How clipping pays, step by step ($2 per 1,000 views)... | https://www.youtube.com/shorts/6XSdT3Osxgk |
-| $3.00 | 28 | ...How to Make $3 Per 1,000 Views Clipping Videos / Step-by-Step 💰... | https://www.youtube.com/shorts/hzxvHwS_Obs |
-| $1.50 | 25 | ...Brands Pay for Podcast Clips — $1 to $1.50 per 1,000 Views... | https://www.youtube.com/shorts/MkgnjZnIzSM |
-| $1.35 | 12 | ...Clipping With AI Pays $1.35 Per 1,000 Views. Worth It?... | https://www.youtube.com/watch?v=0_Ae09SHl-s |
-| $2.00 | 7 | ...The $10K Clipping Lie: What $2 Per 1,000 Views Actually Pays... | https://www.youtube.com/watch?v=Xz8r73REAg0 |
-| $1.00 | 7 | ...GTA 6 Clipping Pays $1 Per 1,000 Views — I Checked the Real Rates (Nov 2026)... | https://www.youtube.com/watch?v=lbSE-33aWKw |
-| $1.00 | 5 | ...Clipping Pays $1 Per 1,000 Views in 2027 — The Math Nobody Shows You... | https://www.youtube.com/watch?v=leWJ2NtWzrA |
 
 ### Income claimed
 
 **These are claims made by people who often sell courses or earn referral fees. None are verified.**
 
-57 mentions in 57 videos. Converted to a month: lowest $15, median $20.0K, highest $1.0M.
+95 mentions in 65 videos. Converted to a month: lowest $15, median $10.0K, highest $2.6M.
 
 | Per month (converted) | Video views | What was said | Link |
 |---|---|---|---|
 | $30.0K | 2.7M | ...The $30K/Month Al Faceless Shorts Method Nobody's Talking About (Full Workflow)... | https://www.youtube.com/watch?v=iJiBJAJRRkk |
+| $200 | 666.7K | ...n reality, making it into an entertaining video is what separates the $200 a month clippers versus the $20,000 a month ones. And because I want to genui... | https://www.youtube.com/watch?v=o_i3MscQJ70 |
+| $20.0K | 666.7K | ...rtaining video is what separates the $200 a month clippers versus the $20,000 a month ones. And because I want to genuinely help you guys succeed, cuz I'm... | https://www.youtube.com/watch?v=o_i3MscQJ70 |
+| $2.0K | 657.2K | ...d of the month that'll be 550 shorts. [music] So, for us to make that $2,000 a month, we need to average about 4,000 views because on average you make abo... | https://www.youtube.com/watch?v=XlQI78muAbY |
+| $2.0K | 657.2K | ...you a payout like this um every so often, and that'll add up to that $2,000 a month. Don't forget, structure your reels hook, story, payoff, and just pos... | https://www.youtube.com/watch?v=XlQI78muAbY |
 | $9.0K | 615.4K | ...How My Faceless Channel Made $300/day in 2 Weeks (Claude Only)... | https://www.youtube.com/watch?v=v_poyKo4prk |
 | $30.0K | 562.5K | ...How I Created a $30,000/month Faceless YouTube Channel Using AI Tools... | https://www.youtube.com/watch?v=Sp83h2FqOH0 |
 | $1.0M | 516.8K | ...Short-Form Expert: "Going Viral Isn't Luck." I Make $1M/Month With 31 Second Videos... | https://www.youtube.com/watch?v=RCu9Hlpmoi0 |
-| $6.5K | 371.2K | ...Claude AI + Whop Clipping = $6,500/Month (Full Tutorial)... | https://www.youtube.com/watch?v=6nGc3yCGByI |
+| $2.0M | 418.3K | ...thing you want to do is So it's true. I quit clipping and we now make $2 million a month doing something different but similar. And before I get into this, I... | https://www.youtube.com/watch?v=jOBjnGKMO5Y |
+| $20.0K | 418.3K | .... So if you guys don't know me, I've been documenting my journey from $20,000 a month all the way up to $2 million a month on this YouTube channel. What st... | https://www.youtube.com/watch?v=jOBjnGKMO5Y |
+| $2.0M | 418.3K | ...ve been documenting my journey from $20,000 a month all the way up to $2 million a month on this YouTube channel. What started as running YouTube shorts and m... | https://www.youtube.com/watch?v=jOBjnGKMO5Y |
+| $2.5M | 418.3K | ...running YouTube shorts and mass clipping campaigns has turned into a $30 million a year content agency. And if you don't know people that we work with, if yo... | https://www.youtube.com/watch?v=jOBjnGKMO5Y |
+| $2.0M | 418.3K | ...g, the best ways to start, and then how you go from starting to doing $2 million a month and actually making this a real business. Because when I was in your... | https://www.youtube.com/watch?v=jOBjnGKMO5Y |
+| $15.0K | 418.3K | ...thing is how do you go from mass clipping which could make you $5 to $15,000 a month into making more than 15 grand, right? How do you start managing clip... | https://www.youtube.com/watch?v=jOBjnGKMO5Y |
+| $2.0M | 418.3K | ...s ago from a cold Instagram DM. Fast forward to now, we're able to do $2 million a month because we DM people and say, hey, we work with Amalfi Jets. Would yo... | https://www.youtube.com/watch?v=jOBjnGKMO5Y |
+| $2.0K | 418.3K | ...iting services. We charge now. So back then I told you guys we charge $2,000 a month for two clips a day. That's where around you guys can start at. Cheap... | https://www.youtube.com/watch?v=jOBjnGKMO5Y |
+| $7.0K | 418.3K | ...have to do is film and post. We charge $6,000 plus a month, actually $7,000 a month now per client for that service. We also require six month commitment... | https://www.youtube.com/watch?v=jOBjnGKMO5Y |
+| $8.0K | 418.3K | ...t the videos. However, in the beginning, this is a very easy three to $8,000 a month, you know, agency model business that's never going to go away. The a... | https://www.youtube.com/watch?v=jOBjnGKMO5Y |
+| $2.0M | 418.3K | ...maybe $1,000 on the website and that same website was able to make us $2 million a month. You guys don't need anything crazy. I don't want to hear any excuses... | https://www.youtube.com/watch?v=jOBjnGKMO5Y |
+| $6.5K | 371.2K | ...Claude AI + Whop Clipping = $6,500/Month (Full Tutorial) You can now get paid by clipping other people's conte... | https://www.youtube.com/watch?v=6nGc3yCGByI |
 | $140.0K | 357.0K | ...Neon pays $140K/month for clippers?! This ain’t content… it’s a CLIP FARM EMPIRE 💸🔥... | https://www.youtube.com/shorts/Hka1-8Bp4Jo |
 | $10.0K | 325.1K | ...How To Make $10,000/Month as a Video Editor (FULL COURSE)... | https://www.youtube.com/watch?v=UHfIHjKA_VI |
 | $3.6K | 298.8K | ...How a Faceless Channel Makes $120/Day (Built in 2 Hours with AI)... | https://www.youtube.com/watch?v=q_xzWupunSY |
-| $120.6K | 265.2K | ...How I Make $120,642.83/month Posting AI Videos On YouTube (Full System)... | https://www.youtube.com/watch?v=pQqp7zJZlq8 |
-| $2.0K | 252.6K | ...Practical Training for Content Rewards 💻 How I Made $2,000 in a Month from Whop? 💵... | https://www.youtube.com/watch?v=mmkItLrqtCg |
-| $1.0M | 179.5K | ...I quit clipping to make $1m/month doing this instead...... | https://www.youtube.com/watch?v=uq4ayrThccQ |
-| $15.0K | 179.1K | ...How to Make $500/day by Clipping (Klap vs Opusclip)... | https://www.youtube.com/watch?v=U5OxFZHdNTM |
-| $1.0M | 154.9K | ...AI Content Expert: “Clips Killed Ads!” How I Make $1M/Month With AI Clipping... | https://www.youtube.com/watch?v=H63D6NyKRZc |
-| $90.9K | 131.8K | ...$21,000/week Clipping with Whop (Full Guide)... | https://www.youtube.com/watch?v=9krpfoW0i5E |
-| $10.0K | 129.0K | ...How to get to $10k/month FAST with Clipping (2026 update)... | https://www.youtube.com/watch?v=5Nc1Bwd3OAk |
-| $30.0K | 117.6K | ...Start a $30k/month Clipping Agency on Whop (step-by-step)... | https://www.youtube.com/watch?v=qsMKnpj2eWI |
-| $10.0K | 99.7K | ...How to Make $10,000/Month With Content Rewards (Full Beginner Guide)... | https://www.youtube.com/watch?v=LrnkY47Z-Is |
-| $20.0K | 79.6K | ...How to Build $20K/Month Faceless Channel (Without Higgsfield)... | https://www.youtube.com/watch?v=hpLTLTAk-6w |
-| $10.0K | 68.6K | ...a no bs guide to clipping for beginners. ($10k/month)... | https://www.youtube.com/watch?v=mhM8hkX7O1U |
-| $15.0K | 66.0K | ...I Made $500/Day Through Clipping... | https://www.youtube.com/watch?v=QukorEJ8mAM |
-| $30.0K | 53.2K | ...Generate Faceless True Crime YouTube Videos With AI ($1,000/Day)... | https://www.youtube.com/watch?v=dFEZHcHemkg |
-| $20.0K | 28.0K | ...Togi's CLIPPERS Make $20,000 a MONTH 😲🙏... | https://www.youtube.com/shorts/4aTLTQoceU4 |
-| $99 | 27.7K | ...I Rebuilt a $99/Month AI Clipper With Claude Code... | https://www.youtube.com/watch?v=8kHkvxO_Lq4 |
-| $30.0K | 25.4K | ...Generate Faceless Sports YouTube Videos With AI ($1,000/Day)... | https://www.youtube.com/watch?v=WlfMU9l5uGQ |
-| $10.0K | 22.3K | ...FULL GTA 6 CLIPPING COURSE 🔥 / $0 TO $10K/MONTH (100% FREE)... | https://www.youtube.com/watch?v=-KvIMKn8zfI |
+| $10.0K | 297.3K | ...online? So, I'm Kaden. I'm the founder of Blueprint, and I make over $10,000 a month just by doing content clipping or just clipping in general. And you c... | https://www.youtube.com/watch?v=iOspiew0D94 |
+| $2.0K | 283.3K | ...posting content that is not on TikTok and it allowed me to make over $2,000 last month. So, just make sure to be careful with that and be smart about it. So... | https://www.youtube.com/watch?v=w2Vmzei6w8M |
 
 ## By search phrase
 
