@@ -36,7 +36,7 @@ or by selling clipping to creators and brands for a retainer.
 ## 2. What 1,569 YouTube videos about clipping show
 
 `data/clips.csv` holds 1,569 videos and Shorts from 52 searches, and
-`data/report.md` is the full analysis. The counts below are from titles; `PLAYBOOK.md` covers what the 182
+`data/report.md` is the full analysis. The counts below are from titles; `PLAYBOOK.md` covers what the 333
 transcribed videos actually say.
 
 - **Whop is the default.** It is named in 154 titles, Content Rewards in 93,
@@ -117,13 +117,11 @@ sources above cover the same ground.
 
 ## 7. Not done yet
 
-- **Transcripts cover 182 of 1,569 videos** (the 182 most-viewed long videos
-  about clipping, minus one with no captions). They came through the connected
-  Firecrawl service at 5 credits each (915 credits) until the credits ran out.
-  `PLAYBOOK.md` is built from them. The remaining 153 long clipping videos are
-  listed in `data/todo_urls.txt` for the free route:
-  `python transcribe.py --urls data\todo_urls.txt` on your own PC (YouTube
-  blocks free transcript requests from cloud servers).
+- **Transcripts cover 333 of 1,569 videos**: every long video (4+ minutes)
+  about clipping in the list except 2 that have no YouTube captions (listed in
+  `data/todo_urls.txt`; they need Whisper on your PC). All came through the
+  connected Firecrawl service at 5 credits each (1,680 credits in total).
+  `PLAYBOOK.md` is built from them; the fact sheets are `data/notes/`.
 - **`transcribe.py` is still untested on live video** for the same reason.
 - **No Instagram or Facebook data.**
 - **Content Rewards sign-up** is still unfinished (no code arrived by email).

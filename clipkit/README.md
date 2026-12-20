@@ -2,7 +2,7 @@
 
 Research clipping as a business: collect public videos about clipping, turn them
 into transcripts, and summarise what they say about platforms, payouts, tools
-and risks. Start with [PLAYBOOK.md](PLAYBOOK.md) (what 182 transcribed videos
+and risks. Start with [PLAYBOOK.md](PLAYBOOK.md) (what 333 transcribed videos
 say about Whop, Content Rewards and similar platforms) and [FINDINGS.md](FINDINGS.md) (rates, tools, courses).
 
 | File | What it does | Where it runs |
@@ -11,12 +11,12 @@ say about Whop, Content Rewards and similar platforms) and [FINDINGS.md](FINDING
 | `transcribe.py` | Turns videos into transcripts (youtube-transcript-api, then yt-dlp subtitles, then local Whisper; all free); optional still frames. Takes the CSV or any list of URLs, including Instagram and Facebook Reels | Your own computer |
 | `analyze.py` | Writes `data/report.md` from the CSV and any transcripts | Anywhere |
 | `setup.ps1` | Windows check: Python, the Python packages, ffmpeg, then a 20-video test | Windows |
-| `import_fc.py` | Imports a Firecrawl job export of YouTube transcripts into `data/transcripts` (how the 182 here were added) | Anywhere |
-| `data/transcripts/` | 182 full transcripts plus `index.jsonl` | |
-| `data/todo_urls.txt` | 153 long clipping videos still to transcribe (free, on your PC) | |
+| `import_fc.py` | Imports a Firecrawl job export of YouTube transcripts into `data/transcripts` (how the 333 here were added) | Anywhere |
+| `data/transcripts/` | 333 full transcripts plus `index.jsonl` | |
+| `data/todo_urls.txt` | 2 long clipping videos with no YouTube captions (Whisper on your PC) | |
 | `data/notes/` | Fact sheets extracted from the transcripts, with source ids | |
 | `data/clips.csv` | 1,569 videos and Shorts already collected | |
-| `data/report.md` | Report on those: titles for all, transcripts for 182 | |
+| `data/report.md` | Report on those: titles for all, transcripts for 333 | |
 | `data/campaigns_snapshot.csv` | Ten live Content Rewards campaigns with rates and budgets, 2026-12-19 | |
 
 ## Run it (Windows PowerShell, from this folder)
