@@ -106,6 +106,30 @@ def fetch_captions(yt_dlp, url: str, args, tmp: Path):
     return info, text or None
 
 
+def youtube_id(url: str) -> str | None:
+    m = re.search(r"(?:v=|youtu\.be/|shorts/)([A-Za-z0-9_-]{11})", url)
+    return m.group(1) if m else None
+
+
+def quick_transcript(video_id: str, language: str):
+    """Free fast path: youtube-transcript-api (no audio download). Returns (text, lang) or (None, None)."""
+    try:
+        from youtube_transcript_api import YouTubeTranscriptApi
+    except ImportError:
+        return None, None
+    try:
+        listing = YouTubeTranscriptApi().list(video_id)
+        langs = [t.language_code for t in listing]
+        if not langs:
+            return None, None
+        wanted = [language] + [l for l in langs if l.startswith(language)] + langs
+        fetched = listing.find_transcript(wanted).fetch()
+        text = " ".join(s.text.replace("\n", " ") for s in fetched.snippets).strip()
+        return (text or None), fetched.language_code
+    except Exception:
+        return None, None
+
+
 def download_media(yt_dlp, url: str, args, tmp: Path, want_video: bool):
     fmt = "worstvideo[height>=360]+bestaudio/best[height<=720]/best" if want_video else "bestaudio/best"
     with yt_dlp.YoutubeDL(ydl_options(args, tmp, {"format": fmt})) as ydl:
@@ -180,9 +204,13 @@ def main() -> int:
     if index_path.exists():
         for line in index_path.read_text(encoding="utf-8").splitlines():
             if line.strip():
-                done.add(json.loads(line)["url"])
+                rec = json.loads(line)
+                done.add(rec["url"])
+                if rec.get("id"):
+                    done.add(rec["id"])
 
-    jobs = [j for j in load_jobs(args) if j["url"] not in done]
+    jobs = [j for j in load_jobs(args)
+            if j["url"] not in done and (j.get("id") or youtube_id(j["url"]) or "") not in done]
     print(f"{len(done)} already transcribed, {len(jobs)} to do.")
     made = fails = 0
     for job in jobs:
@@ -193,7 +221,11 @@ def main() -> int:
         try:
             info, text, source = None, None, None
             is_youtube = "youtube.com" in url or "youtu.be" in url
-            if is_youtube and not args.no_captions:
+            yid = youtube_id(url) if is_youtube else None
+            if yid and not args.no_captions:
+                text, lang = quick_transcript(yid, args.language)
+                source = f"captions-{lang}" if text else None
+            if is_youtube and not text and not args.no_captions:
                 info, text = fetch_captions(yt_dlp, url, args, tmp)
                 source = "captions" if text else None
             media = None
@@ -202,7 +234,7 @@ def main() -> int:
             if not text and media and not args.no_whisper:
                 text = whisper_text(media, args)
                 source = "whisper"
-            vid = safe_name(str(job.get("id") or (info or {}).get("id") or url))
+            vid = safe_name(str(job.get("id") or (info or {}).get("id") or (yid if is_youtube else None) or url))
             frames = 0
             if args.frames and media:
                 frames = save_frames(media, (info or {}).get("duration"), args.frames, out_dir.parent / "frames" / vid)

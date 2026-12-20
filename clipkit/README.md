@@ -8,7 +8,7 @@ actually say) and [FINDINGS.md](FINDINGS.md) (rates, tools, courses).
 | File | What it does | Where it runs |
 |---|---|---|
 | `clip_research.py` | Runs about 50 YouTube searches about clipping and saves videos and Shorts to `data/clips.csv` | Anywhere that can reach `www.youtube.com` |
-| `transcribe.py` | Turns videos into transcripts (subtitles first, local Whisper second); optional still frames. Takes the CSV or any list of URLs, including Instagram and Facebook Reels | Your own computer |
+| `transcribe.py` | Turns videos into transcripts (youtube-transcript-api, then yt-dlp subtitles, then local Whisper; all free); optional still frames. Takes the CSV or any list of URLs, including Instagram and Facebook Reels | Your own computer |
 | `analyze.py` | Writes `data/report.md` from the CSV and any transcripts | Anywhere |
 | `setup.ps1` | Windows check: Python, the two packages, ffmpeg, then a 20-video test | Windows |
 | `import_fc.py` | Imports a Firecrawl job export of YouTube transcripts into `data/transcripts` (how the first 40 were added) | Anywhere |
@@ -35,6 +35,17 @@ python transcribe.py
 ```powershell
 python analyze.py
 ```
+
+To finish the long clipping videos that are not transcribed yet (the list is in
+`data/todo_urls.txt`), free, on your own PC:
+
+```powershell
+python transcribe.py --urls data\todo_urls.txt
+```
+
+It tries `youtube-transcript-api` first (fast, no download), then yt-dlp
+subtitles, then local Whisper. YouTube blocks these free routes from cloud
+servers but not from a home connection.
 
 `transcribe.py` skips anything it has already done, so it can be stopped and
 restarted. On an ordinary laptop, expect YouTube subtitles to take a few seconds

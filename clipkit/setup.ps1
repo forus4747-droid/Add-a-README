@@ -1,6 +1,6 @@
 # clipkit setup for Windows PowerShell.
 # Run from the clipkit folder:   powershell -ExecutionPolicy Bypass -File .\setup.ps1
-# Checks Python, installs the two Python packages transcribe.py needs, checks
+# Checks Python, installs the Python packages transcribe.py needs, checks
 # ffmpeg, then runs a 20-video search test.
 
 $ErrorActionPreference = "Stop"
@@ -22,7 +22,7 @@ if ([version]$version -lt [version]"3.9") {
 Write-Host "Python $version found ($python)."
 
 Write-Host "Installing yt-dlp and faster-whisper (used by transcribe.py)..."
-& $python -m pip install --upgrade --quiet yt-dlp faster-whisper
+& $python -m pip install --upgrade --quiet yt-dlp faster-whisper youtube-transcript-api
 if ($LASTEXITCODE -ne 0) {
     Write-Host "pip install failed. clip_research.py and analyze.py still work; transcribe.py will not." -ForegroundColor Yellow
 }
