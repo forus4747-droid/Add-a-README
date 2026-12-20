@@ -1,0 +1,334 @@
+# Notes G: clipping transcripts (36 videos)
+
+Captions are auto-generated, and some videos are in Hindi or Urdu. Names and numbers the captions got wrong are marked "(garbled)". The captions often render "Whop" as "Wopp", "Womp", "Warp", "WAP", "Woop" or "Vouv". Many uploaders sell courses or AI tools, or are affiliates for them (see §8).
+
+## 1. Platforms
+
+### Content Rewards (CR, runs inside Whop)
+- **How it works**: CR is a section of Whop (Discover → Content Rewards) and also has its own site. Brands, agencies and creators fund campaigns. You post on your own account and submit the post link [cRvaGEkUmso, v3UeNSOU45o, 2_zyeTNyO-4].
+- **Campaign types**: clipping, UGC, logo (put the brand's logo on any content), and music [2_zyeTNyO-4, cRvaGEkUmso].
+- **Filters**: platform (YouTube, TikTok, IG, X, Facebook), category, clipping vs UGC, listing date, verified tick [cRvaGEkUmso, 2_zyeTNyO-4, GexnxcrAi7w].
+- **CR's own published data, as read on screen** [0_Ae09SHl-s]:
+  - Brand side: the minimum campaign budget is $1,000. Pay types are per 1,000 views, per post, retainer, or a pool split by views.
+  - Rate index (Nov 30, 705 live campaigns): median $1.35/1k. Half the campaigns pay $1–2, the most common rate is $1 (201 campaigns), and the range runs from $0.05 to one $1,000/1k outlier (mean $3.10).
+  - Median rate by platform: TikTok $1.35; IG, YouTube and X $1.50; Facebook $1.
+  - Median rate by niche: technology $2, health/wellness $1.75, finance $1.50, music $1. Clipping-only campaigns $1.40 vs UGC $2.
+  - Real blended spend: $1.37M for 2.12B tracked views ≈ **$0.65/1k**. The 20 largest campaigns averaged ~$0.55/1k.
+  - Nov 26 (295 campaigns): the median creator had 3 approved clips; the top quartile had 6 or more.
+- **Fees**: 10% of each payout on per-view campaigns (some older campaigns 7%). Worked example: 8,000 views at $1.75 = $14 − $1.40 = $12.60. Creators pay no fee on per-post or retainer campaigns with budgets of $5k or more [0_Ae09SHl-s].
+- **Typical terms** [0_Ae09SHl-s]:
+  - Minimum payout is usually $2 (about 2,000 views at $1).
+  - The per-clip cap is usually $200.
+  - Payout rounds are 7 days of earning plus a 3-day hold, so a new round starts about every 10 days.
+  - A clip stops earning 30 days after you submit it.
+  - You can withdraw from $1 to a bank, PayPal or a wallet; the payment provider may add its own fee.
+  - The same timing was described in an AI answer [lEkUms707a4].
+- **Minimums and caps seen on screen**:
+  - "Rich" podcast campaign: $5k budget, $2/1k, $20 minimum (10k views), $400 max per clip; on X the max was $750 [2_zyeTNyO-4].
+  - Beyond the Wealth podcast: 10,000-view minimum [v3UeNSOU45o].
+  - Campaign with a 3,000-view minimum [zzr1s9nBNmA].
+  - Jake Paul campaign: minimum was 5,000 views ($2.50), later lowered to 2,500 [lEkUms707a4].
+  - YouTube $1.40/1k, but nothing is released until the clip reaches $2 [KaVuUhkZxZs].
+  - Sega Metaphor: $18k budget, $2/1k on YouTube and TikTok, $1.50/1k on IG, $1,500 max per post, 1,000-view minimum [g7JY6nkO2zs].
+  - One cap of $50 per clip on a $1 CPM campaign [2jffJAbkBZs].
+- **More campaign examples**:
+  - Shuffle: $25k budget, $1.50/1k, IG, TikTok, X and YouTube [2_zyeTNyO-4].
+  - "Cairo Clips": TikTok only, $1.25/1k [2_zyeTNyO-4].
+  - Based: $2/1k, $40k budget, meme edits [16DvAeN5fTw].
+  - Nick Melanoski real-estate podcast: $1.50/1k, 2-day review [128gKkv2pRs].
+  - Octagon MMA: $1/1k, 11 clippers, needs an MMA page with ≥1% engagement [X0YPAN5GqpM].
+  - Rolling Slots logo campaign: $0.20/1k [cRvaGEkUmso].
+  - Roblox/RBX campaign [KaVuUhkZxZs].
+  - CR's own campaign: $15/1k for long-form YouTube videos about CR [16DvAeN5fTw].
+- **Submission**:
+  - Submit within 30 minutes of posting, or you cannot submit at all [0_Ae09SHl-s, KaVuUhkZxZs, GexnxcrAi7w].
+  - Only views on your own post count [0_Ae09SHl-s].
+  - Many campaigns ask for an audience-demographics screenshot (geography, age, gender) [KaVuUhkZxZs, cRvaGEkUmso].
+  - Every clip is reviewed. Average review time is shown per campaign (2 days; one was 6 hours) [KaVuUhkZxZs, 128gKkv2pRs].
+  - Views are checked for bot traffic, and flagged payouts are held [0_Ae09SHl-s].
+- **Account and audience requirements**:
+  - No follower minimum, and most campaigns need no application [0_Ae09SHl-s, GSOcTfCOaIA].
+  - 108 of 705 campaigns require applying first [0_Ae09SHl-s].
+  - 71 of 562 campaigns require approval of a draft before you post [0_Ae09SHl-s].
+  - Audience rules: 50% tier-1 (US/UK/CA/AU) [2_zyeTNyO-4]. Accepted with 25% US + 3% UK; screenshots showing 30–40% tier-1 work [KaVuUhkZxZs].
+- **Verification and payout**:
+  - Complete email/profile/payment verification before full use [cRvaGEkUmso].
+  - Withdrawals needed a Stripe account at the time (no direct bank or PayPal) [v3UeNSOU45o].
+  - South Africa is listed as a payout country (Capitec bank) [lEkUms707a4].
+  - Nigerian bank accounts are not paid; public campaigns mostly pay via PayPal or foreign tools, and some private campaigns pay in crypto [2_zyeTNyO-4].
+  - One campaign paid only when the campaign ended [lEkUms707a4].
+  - Payout frequency (daily, weekly or monthly) is set in each campaign's brief [2_zyeTNyO-4].
+- **Support**: each campaign has a support chat, some of them AI-run. CR's main support chat "doesn't work", per one clipper [KaVuUhkZxZs].
+- **Scale claims**:
+  - CR paid clippers $3M in one week; Drake made a six-figure deposit for an Ice Spice campaign. Claimed by Crayo's owner, who says he represents CR [GSOcTfCOaIA].
+  - CR's owner says hundreds of clippers have made $8k, $20k and $40k (second-hand) [2O5GFKOCALQ].
+- **Agencies run their campaigns on Whop + CR**: Whop hosts the training, rules, winnings and chat; CR is the tracking and approval backend. Its dashboard shows views, likes, comments and shares per submission; approve, deny or flag for botting; and total views, payout and effective CPM [VBdgEyfRUWg].
+
+### Other platforms
+- **Vyro** ("MrBeast's platform"):
+  - $1–5/1k; newer, with fewer clippers and fewer campaigns [eaYPT1Remus].
+  - TikTok, Reels and Shorts views are tracked in one combined pool [eaYPT1Remus].
+  - Example: 10k views at $2 = $20, paid on approval [ZDKeG88-dp0].
+  - Also called "Virals" (garbled), $1–3/1k [2O5GFKOCALQ].
+- **reach.cat**:
+  - Rate quoted as "$1 to $600 CPM" (garbled, probably $1–6).
+  - Verified views on TikTok, Reels, Shorts and X.
+  - Paid weekly in USDC crypto; no KYC; about 5-minute onboarding.
+  - Many campaigns are not in English.
+  - Clippers are said to be moving there from Whop [eaYPT1Remus].
+- **clipping.net**: named as a campaign platform [mhM8hkX7O1U, ZDKeG88-dp0, 2O5GFKOCALQ].
+- **ClipFarm**: YouTube Shorts-only brief, $1/1k, $400 max per clip [2_zyeTNyO-4]; has its own support chat [KaVuUhkZxZs].
+- **Clip Affiliates and clipping.io**: pay on sales rather than views, so earnings are high-variance [eaYPT1Remus].
+- **Kick Clipping Program** [2jffJAbkBZs]:
+  - Kick pays you to clip whitelisted streamers (Adin Ross, Neon, xQc).
+  - Average $0.20–0.40/1k; the rate depends on the streamer.
+  - No per-clip cap, so 1M views at $0.40 = $400.
+  - Beginners apply with 5 well-edited clips on a new Kick-branded account. It used to require 30 days of posting plus follower and view goals.
+  - Payouts have been consistent for about a year (his experience).
+- **Kick logo rule**: the Kick logo must be on every clip or there is no pay. Typical rate $0.10–0.40/1k, some $2–3. Clavicular says Kick spends "over six figures a month" clipping him. Stake (which owns Kick) ran the same logo-on-clips model [VBdgEyfRUWg].
+- **Discord campaign servers**:
+  - **MonsterLab**: the "Elephant Clipping" political campaign claims $600k/month with no budget cap; apply by questionnaire, reply within 1–2 hours [GuKVYG7gptI].
+  - **Forever Media**: 14k clippers; pays via PayPal or crypto only; approval within 3–4 hours; paid within 24 hours [Pf9D14N4RhU].
+  - **Reap AI server** (name garbled): Neon campaign with a $3k budget; ≥30% tier-1 audience; #reapclip hashtag; Reap logo required; PayPal [LPox46kR1Zo].
+  - **Caleb Hammer**: $0.75/1k via Discord [VBdgEyfRUWg].
+  - On Discord you verify an account by pasting a code into your bio or description [Pf9D14N4RhU].
+- **Direct streamer and creator rates from press** [sh3Z8Hh7H2I]:
+  - N3on: $40–50 per 100k views ($0.40–0.50/1k). He paid >$1.4M to 303 clippers in 5 weeks (Business Insider).
+  - MrBeast reportedly pays $0.50/1k.
+  - NPR: baseball clips at $1/1k; an AI startup at $25/1k.
+- **Lacy**: reportedly paid $30k/month to GTA clippers (hearsay) [urH8lWWkIfE].
+- **Native creator funds**: TikTok pays only on videos over 1 minute [2O5GFKOCALQ].
+- **YouTube Partner Program**:
+  - Plain clips are not monetizable under the reused-content rule, even with the creator's permission [sh3Z8Hh7H2I, 2jffJAbkBZs].
+  - One original Short with 33k views earned $7.85 ("CPM 36", garbled) [2jffJAbkBZs].
+
+## 2. Why clips were rejected or unpaid
+- **CR's three automatic checks** [0_Ae09SHl-s]:
+  - The post must come from a connected, verified account.
+  - A post can be submitted to one campaign only, ever.
+  - It must be submitted within 30 minutes of posting.
+- **Rejections by the campaign team** [0_Ae09SHl-s]:
+  - Missing brief details: hook, tag, handle, length, or a banned element.
+  - Reusing the same edit in two campaigns.
+  - Swapping in a competitor's logo.
+  - Missing proof, such as an analytics screen recording.
+  - An Instagram collab co-post made without permission.
+  - Missing FTC disclosure.
+- **Things that keep you from being paid** [0_Ae09SHl-s]:
+  - Resubmitting a pending clip fails the "once ever" rule. Pending does not mean rejected.
+  - Fake views mean a permanent ban.
+  - Each rejection can be appealed once.
+- **Brief violations seen elsewhere**: posting outside YouTube Shorts on a Shorts-only campaign; missing the subscribe call to action [2_zyeTNyO-4]. Wrong tag placement, or a missing pinned comment with a link, on a separate "learn" page of requirements [v3UeNSOU45o].
+- **Analytics rejections**: clips with 1,000+ views were rejected for missing audience data. The fix is to send analytics or a screen recording in the campaign's support chat once the data populates [KaVuUhkZxZs].
+- **Rejection rates reported**:
+  - 60 uploads → 18 approved, 14 rejected, including some 100k+ view clips [KaVuUhkZxZs].
+  - 100–150 outsourced clips → only 2–3 approved [zzr1s9nBNmA].
+- **Missed minimums**: clips stuck at 2.9k under a 3k minimum, or at 1k [zzr1s9nBNmA]. Jake Paul clips at 1.2–3.4k against a 5k minimum [lEkUms707a4].
+- **Campaigns that ended or vanished**:
+  - Budget ran out right after a clip hit the minimum. Budget refills start from zero [zzr1s9nBNmA].
+  - Togi campaign ended before upload [lEkUms707a4].
+  - Based campaign disappeared without notice on day 5 [16DvAeN5fTw].
+  - A $4,965 pool was fully paid out with 9 days left, so late-blooming Shorts earn nothing [v3UeNSOU45o].
+- **Platform suppression**:
+  - A new channel with 4 uploads in 6 minutes, all of moments every other clipper had also cut, got 0–2 views [lEkUms707a4].
+  - TikTok blocked an upload as "unoriginal content" [16DvAeN5fTw].
+  - Re-uploading others' clips gets flagged as unoriginal [mhM8hkX7O1U].
+- **Claim**: 60–70% of campaign clips never hit the minimum views; source not given [128gKkv2pRs].
+
+## 3. Picking campaigns
+- **Sort and filter**:
+  - Sort by "most paid out"; some new campaigns never pay [128gKkv2pRs, eaYPT1Remus, 2O5GFKOCALQ].
+  - Skip campaigns with more than 80% of the budget spent; 20–80% used is fine [128gKkv2pRs, eaYPT1Remus, zzr1s9nBNmA, 2O5GFKOCALQ].
+  - Prefer $1–3/1k. Higher rates bring more competition, stricter rules, or a face/own-filming requirement [128gKkv2pRs, eaYPT1Remus, 2O5GFKOCALQ].
+- **Contrary advice**: pick newly launched campaigns with a healthy pool [m2a9XRw12so]. Elsewhere, a fresh campaign that has paid no one is called suspicious [2_zyeTNyO-4].
+- **Quick formula**: rate × 0.9 = net rate. Hourly target ÷ net rate = thousands of views needed per hour of work. At $15/h that is ~11k views/h on a $1.50 campaign and ~16.7k on a $1 campaign [0_Ae09SHl-s].
+- **Check before joining**:
+  - Minimum payout vs your realistic views; avoid 100k-view or $100 minimums [2_zyeTNyO-4, mhM8hkX7O1U].
+  - Per-clip cap [2jffJAbkBZs].
+  - Footage supplied (Drive/Dropbox) vs self-download [2_zyeTNyO-4].
+  - Clear vs vague rules [2_zyeTNyO-4].
+  - Number of allowed platforms [2O5GFKOCALQ].
+  - Top-3 earners list [g7JY6nkO2zs].
+- **Pick the creator, not only the rate** [fTizgSsezVg, zzr1s9nBNmA]:
+  - Choose known, entertaining, clear-English creators with enough footage for dozens of clips.
+  - A boring creator at a high CPM still pays $0.
+  - Lifestyle, trading and money creators are easier than podcasts for beginners.
+- **Starting out**:
+  - Stay on one campaign until its budget is gone and test styles [fTizgSsezVg].
+  - Easier first campaigns: game or movie campaigns with footage supplied, and logo campaigns [cRvaGEkUmso].
+- **Red flags**:
+  - Random-influencer campaigns with unrefilled budgets or no replies [mhM8hkX7O1U].
+  - Unclippable "talking product" campaigns that just harvest views [mhM8hkX7O1U].
+  - Campaigns that need an existing niche page with an engagement-rate minimum [X0YPAN5GqpM].
+- **Lower CPMs can attract more total views and submissions**; seen from the agency side [VBdgEyfRUWg].
+
+## 4. Making clips
+- **Finding moments**:
+  - Sort the creator's channel by Popular [2_zyeTNyO-4].
+  - Read the comments; use YouTube's "most replayed" heatmap [2_zyeTNyO-4].
+  - Copy the structure of viral reels in your niche using the campaign's own footage [zzr1s9nBNmA, fTizgSsezVg].
+  - Check MonsterLab's "Top clips" tab [GuKVYG7gptI].
+- **What tends to go viral**: an unexpected turn; strong emotion or a polarizing figure (gets shared); new or useful information (gets saved); satisfying, tight edits [GuKVYG7gptI].
+- **Structure**:
+  - Open on the peak or reaction, not the setup. End on the payoff. The clip must make sense to someone who never saw the stream [2O5GFKOCALQ, aRMloPQ7LFM, m2a9XRw12so].
+  - Hook–context–payoff [fTizgSsezVg, sPh0fbd30is].
+  - Most swipes happen in the first 2 seconds [aRMloPQ7LFM].
+  - Cut test: if a part can go and the clip still makes sense, cut it [2_zyeTNyO-4].
+- **Format**:
+  - 9:16 with a blurred background and a top caption that complements, not repeats, the clip and opens a curiosity loop [2_zyeTNyO-4].
+  - 1:1 clip inside the frame with a one-line context headline [sPh0fbd30is].
+  - Streams: face-cam on top, gameplay below [2O5GFKOCALQ, RvkrEcJF8d8]; or 4:3 inside the frame with the streamer overlay [2jffJAbkBZs].
+- **Editing**:
+  - Word-by-word captions with the keyword highlighted, kept in the safe area [aRMloPQ7LFM, 2O5GFKOCALQ].
+  - Change something every 2–3 seconds [aRMloPQ7LFM].
+  - Use sound effects sparingly [aRMloPQ7LFM].
+  - Colour grade; sync music to cuts [sPh0fbd30is].
+- **Length**:
+  - About 20 seconds beat 1-minute clips on YouTube; ≥50% retention is needed [lEkUms707a4].
+  - Podcasts can run 1:30 for context [2_zyeTNyO-4].
+  - Brief minimums such as >10 seconds [g7JY6nkO2zs].
+- **Hashtags and captions**:
+  - Hashtags matter little; use 1–3 to categorize [2_zyeTNyO-4], or about 5 relevant ones [sPh0fbd30is].
+  - Descriptive captions help podcast SEO [2_zyeTNyO-4].
+  - Briefs often cap hashtags (≤3) and mandate captions [g7JY6nkO2zs].
+- **Warm-up**:
+  - 3 days, 30–60 minutes a day: scroll, like, save, comment, repost 1–2, follow ≤5 niche creators a day. Day 1 broad niche, day 2 the campaign's topic. Warm up 15–30 minutes before each post [cRvaGEkUmso].
+  - About 1 day on YouTube, 3–4 on TikTok, 5–6 on Instagram (his practice) [fTizgSsezVg].
+  - Instagram about 5 days (20 minutes of niche scrolling twice a day); YouTube needs none [sPh0fbd30is].
+  - New accounts that mass-post get restricted to zero impressions; older Gmail-made accounts help [zzr1s9nBNmA].
+  - About 80% of beginners don't warm up properly [mhM8hkX7O1U].
+- **Posting frequency**:
+  - YouTube: 1 Short a day per channel [fTizgSsezVg, sPh0fbd30is]. 2 a day spaced hours apart at US-morning times; never two at once (one tanked) [lEkUms707a4].
+  - Instagram: up to ~5 a day, spaced [fTizgSsezVg].
+  - TikTok and Instagram: 3+ a day each [sPh0fbd30is].
+  - 2–5 a day, every day; skipping is only safe once a page has 50k+ followers [mhM8hkX7O1U].
+  - 30 low-quality posts a day gets suppressed [2O5GFKOCALQ].
+- **Accounts**:
+  - One niche per account; don't hop niches weekly [mhM8hkX7O1U].
+  - Run multiple pages per campaign: 3–4 accounts, rebranded when you switch campaigns [zzr1s9nBNmA, fTizgSsezVg].
+  - Many campaigns need a dedicated page with the creator's name in the username, a bio link, and a clickable tag [2_zyeTNyO-4, VBdgEyfRUWg].
+  - Cross-post the core clip but change a frame, crop or text element [fTizgSsezVg].
+- **Tier-1 reach without a VPN**: watch target-country content during warm-up; post at US active hours; use US slang (a "y'all" clip hit 100k) [cRvaGEkUmso]. Post at night from India [Pf9D14N4RhU].
+- **Niches that pay or perform**:
+  - Tech campaigns have the highest median rate [0_Ae09SHl-s].
+  - Political and polarizing clips earned the most in examples [GuKVYG7gptI].
+  - Lifestyle and trading creators [zzr1s9nBNmA].
+  - Big-name streamers: Speed has 1,000+ clip accounts [2O5GFKOCALQ]; Jake Paul beat lesser creators [lEkUms707a4].
+- **Tools and prices**:
+  - CapCut (free) [2_zyeTNyO-4, g7JY6nkO2zs].
+  - Opus Clip: free with watermark, 60 minutes/month, exports expire in 3 days; Starter $15; Pro $29 [0_Ae09SHl-s, 2O5GFKOCALQ, NWzvzcJXpCY].
+  - Klap: $29 for 100 clips/month [2O5GFKOCALQ, ZDKeG88-dp0].
+  - Chop AI: £20/month for 4 hours of footage [NWzvzcJXpCY].
+  - Submagic: $19 for 15 videos, $39 for 40; Magic Clips is a $19 add-on [NWzvzcJXpCY, nxHIHMk5T1c].
+  - Riverside: $24–29/month [nxHIHMk5T1c].
+  - Flowjin: $19 for 150 minutes [nxHIHMk5T1c].
+  - Crayo [GSOcTfCOaIA]; Higgsfield [128gKkv2pRs]; Vain Video [fTizgSsezVg]; Reap [LPox46kR1Zo].
+  - CFA autoclip Discord bot for Kick [2jffJAbkBZs].
+  - SupoClip: free, self-hosted [0srEVvQN9zk].
+- **Opposing views on AI clips**: "Opus clips get zero views; stop using AI" [mhM8hkX7O1U] vs AI clips being "good enough" [GSOcTfCOaIA].
+
+## 5. Reported earnings
+- $172 from one clip with 183k views, made the same day on CR. Shown on a phone, filmed by a promoter [GSOcTfCOaIA].
+- $3.61 in 7–8 days: YouTube, new channel, ~10k total views, 4 clips approved; paid at campaign end. Shown [lEkUms707a4].
+- $97.90 in less than a day: 2 clips (TikTok + IG), ~52k views, from an established 212k-follower IG page (43.9% US). Shown, earned but not withdrawn [g7JY6nkO2zs].
+- $545 Whop payout, shown dated "today", from 4 hired editors (₹100/clip, 100–150 clips, 2–3 approved at 200k/300k views). An earlier organic payout of $350 [zzr1s9nBNmA].
+- About ₹5–6k withdrawn in 1–2 weeks (claim). One Roblox clip showed $9 [KaVuUhkZxZs].
+- $22 in 24 hours on the Forever Media Discord: 3 IG clips at 43k/38k/28k views, paid in crypto. Shown. He also says "10,000+ views total" (inconsistent) [Pf9D14N4RhU].
+- $3,000+ in 30 days on CR; single clips at $320+ and $400+. Dashboard and invoice described by an AI-sounding narration; unverified [m2a9XRw12so].
+- $25,752.90 total on CR (title claim). Students: $67k+, $70 paid + $160 pending after 3 weeks, ~$200 queued. Claims from a course seller [fTizgSsezVg].
+- Clip earnings from a Discord owner: $1,534 (Tony Robbins), $1,400 in one day (Trump edit), $750 in 2 days, $200 in 4 days, $174 in 7 days. Shown as examples; the owner runs the platform [GuKVYG7gptI].
+- Agency dashboard: ExoRichBoy campaign 1.1M views, $900 paid out at a $1 CPM, 334 clips. Jack Morrison 1.9M + 2.5M views, 679 clips. Shown [VBdgEyfRUWg].
+- $5 bonus for submitting his own video to a campaign, not clipping [v3UeNSOU45o].
+- $0: Based campaign vanished [16DvAeN5fTw]. 14-day test, no results yet [X0YPAN5GqpM].
+- Peak of $50–60k/month from a clipping agency; first $1M at 19. Claim [GSOcTfCOaIA].
+- Clippers on the TJR campaign make "a couple thousand a month" (hearsay) [mhM8hkX7O1U].
+- Personal page reached 70k followers in 5 months; no money in the first 1–1.5 years [mhM8hkX7O1U].
+- A clipper's first payout was $12, then $2,500 two weeks later from affiliate sales (NPR) [sh3Z8Hh7H2I].
+- **Projections (not results)**:
+  - 100 clips/day × 1k views = $100/day [GSOcTfCOaIA].
+  - 10 clips/day × 10k views = $3k/month [aRMloPQ7LFM].
+  - 300 posts/month × 5k views at $2 = $3k [2O5GFKOCALQ].
+  - $1k in the first month = 2.5M views at Kick rates [2jffJAbkBZs].
+  - $560/month from $20/clip [lEkUms707a4].
+  - CR's own example works out to about $9/hour [0_Ae09SHl-s].
+- **Realistic first-month targets**: $100–200 [fTizgSsezVg]; "probably not $1,000 in your first month" [mhM8hkX7O1U].
+
+## 6. Automation
+- **Own pipeline built with AI** [lEkUms707a4]:
+  - A "clipping studio" built with Codex/ChatGPT over 3–4 five-hour sessions, plus the Gemini API.
+  - A Chrome agent posted to YouTube.
+  - The first automated batch got 0–2 views; it looked like a bot.
+- **Claude-planned agency loop** [3DR1Q_ikcBw]: transcript → agent picks stories, numbers and spicy lines → hook gate → cut/render → QC → auto-post to IG and YouTube Shorts → measure at 72 hours → keep the winning hook and make more in that format, in batches of 20.
+- **"Clipper" Claude skill** (free on GitHub) [RvkrEcJF8d8]:
+  - Finds moments from audio (laughs, screams), the face-cam, and game speed.
+  - Claude checks the transcript and frames, drops loading screens and donation alerts, scores each clip /100, and writes titles.
+  - It can grab the last 20 minutes of a live stream.
+  - Rendering runs locally; only the judging uses Claude.
+  - The Pro version ($29–49 on Whop) watches Twitch, YouTube or Kick live using chat, voice and Twitch viewer-clip data. Claim: the first clip posted usually takes the views.
+- **Cost of LLM-only clipping**: a 2-hour stream transcript is ~67k tokens, which hits usage limits, and the output is still only timestamps [2O5GFKOCALQ].
+- **SupoClip self-host** [0srEVvQN9zk]:
+  - Docker + Whisper + free Gemini Flash-Lite, run locally at localhost:3107.
+  - Settings: max_clips 20; retries raised from 3 to 8.
+  - A 30-minute video became 9 clips in a few minutes.
+- **Higgsfield** [128gKkv2pRs]:
+  - Asked for 20 clips, got 11; it timed out once and needed a retry.
+  - Virality scoring of hook and retention.
+  - AI B-roll over static talking heads; prompt for slow camera motion, because fast motion looks fake.
+- **Reap**: live-stream auto-clips are emailed as the streamer goes live [LPox46kR1Zo].
+- **Kick**: the CFA Discord bot auto-edits Kick clips into 9:16 with overlays [2jffJAbkBZs].
+- **Scheduling**: Chop AI and Opus auto-clip and schedule posts [NWzvzcJXpCY].
+- **Opus's own guide**: 40+ clips from one video in under 15 minutes (claim); "not every AI clip is publish-ready" [0_Ae09SHl-s].
+- **What can't be automated** (stated):
+  - Judgement on the hook in the first second, the brief's exact rules, and whether the clip stands alone [0_Ae09SHl-s].
+  - Picking which AI outputs to post [fTizgSsezVg].
+  - Clip quality: "making bad clips faster doesn't help" [X0YPAN5GqpM].
+  - Templated bulk edits now count as non-original on YouTube [3DR1Q_ikcBw].
+- **Break-even**: a $15/month tool at $1.35 net of fees needs ~12,300 views/month [0_Ae09SHl-s].
+
+## 7. Scams, ToS risks, things not to copy (warnings only)
+- **VPN or proxy to fake tier-1 reach**: a VPN or a foreign SIM for TikTok [cRvaGEkUmso]; a US VPN extension before opening Whop [GexnxcrAi7w]. Don't copy; this risks bans and rejections.
+- **Blank demographics screenshot**: submit a blank one first and the real one later [cRvaGEkUmso]. Risky; may break brief rules.
+- **Botting and paid views**: botting, paid views and paid ads are banned on CR (permanent ban) [0_Ae09SHl-s, VBdgEyfRUWg], on Forever Media [Pf9D14N4RhU], and on Reap [LPox46kR1Zo].
+- **YouTube originality policy** [3DR1Q_ikcBw, sh3Z8Hh7H2I, v3UeNSOU45o]:
+  - Voiceovers on others' clips, minor caption or tint changes, and templated bulk edits are not "original".
+  - Reused content can cost monetization on monetized or soon-to-be-YPP channels; keep campaign clipping on separate accounts.
+- **Instagram reposts**: one creator reposts the same clip 12 times a day with flip and colour-grade changes [GSOcTfCOaIA]. Others got strikes or ~300 views doing that [GSOcTfCOaIA].
+- **FTC disclosure is required**: use "ad" or "sponsored" in the video, not "sp" or "collab", and tick YouTube's paid-promotion box [0_Ae09SHl-s]. Mark as ad and tag the brand [cRvaGEkUmso].
+- **Permission**: only clip streams you're allowed to clip (your own, Creative Commons, official campaigns), and keep the logo and caption the brief sets [RvkrEcJF8d8].
+- **Hype and affiliate bias**:
+  - "Generational wealth" GTA6 videos are AI-tool affiliates [2jffJAbkBZs].
+  - YouTubers are paid via Whop campaigns to talk favourably about Whop [v3UeNSOU45o].
+  - Gambling campaigns exist, e.g. the Rolling Slots logo and Stake/Kick [cRvaGEkUmso, VBdgEyfRUWg]. One promoter refuses gambling and explicit campaigns [GSOcTfCOaIA].
+- **Unreliable claims**: that MrBeast founded Vyro, and which platform copied which [ZDKeG88-dp0].
+
+## 8. Other notes for running at scale
+- **Volume vs quality**: "volume game" with simple edits, but not raw reuploads [zzr1s9nBNmA]. "Consistency + quality"; track your own retention data [mhM8hkX7O1U].
+- **Analytics loop**: compare the retention of your top vs bottom clips among the last 20 [mhM8hkX7O1U]. Log which edits won and double down [aRMloPQ7LFM].
+- **Outsourcing**: paying beginner editors ₹100/clip upfront put all the rejection risk on the buyer; 2–3 of 100–150 clips were approved [zzr1s9nBNmA].
+- **Double-dipping**: campaign pay plus native platform pay (TikTok >1 min, YouTube Shorts) [2O5GFKOCALQ]. But YouTube won't monetize plain clips [sh3Z8Hh7H2I].
+- **Timing beats polish on live campaigns**: the first clip up takes the views [RvkrEcJF8d8, 2O5GFKOCALQ].
+- **Budget timing**: campaigns can drain in hours; Shorts that bloom late earn nothing once the pool is empty [v3UeNSOU45o].
+- **Payments by country**:
+  - India: bank transfer via Whop; Discord servers pay crypto or PayPal [Pf9D14N4RhU].
+  - Nigeria: needs PayPal abroad or crypto campaigns [2_zyeTNyO-4].
+  - South Africa: Capitec bank; can't reach the tier-1 TikTok audience [lEkUms707a4].
+  - Philippines: tier-1 reach is hard [cRvaGEkUmso].
+- **Smaller platforms or Discords**: less competition and faster approval (3–4 hours, paid within 24 hours) [Pf9D14N4RhU, eaYPT1Remus].
+- **Unapproved clips with views still work as a portfolio** for pitching creators directly [zzr1s9nBNmA, ZDKeG88-dp0].
+- **Agency economics, for reference**:
+  - Clients deposit a monthly budget and set a CPM of $0.50–3, hosted on Whop + CR [VBdgEyfRUWg].
+  - A $3k/month retainer, or a $1k non-refundable trial month [BmmgWXI3uRo].
+  - Clavicular: 2.2B views/month, 69k videos, 1,610 paid clippers [VBdgEyfRUWg].
+- **Sellers and promoters in this set**:
+  - Crayo / CR: [GSOcTfCOaIA]
+  - Nigerian class: [2_zyeTNyO-4]
+  - Chop / Riverside affiliate: [NWzvzcJXpCY, nxHIHMk5T1c]
+  - Higgsfield: [128gKkv2pRs, eaYPT1Remus]
+  - Vain / Verity course: [fTizgSsezVg, sPh0fbd30is]
+  - MonsterLab: [GuKVYG7gptI]
+  - Clipper Pro: [RvkrEcJF8d8]
+  - "Unbounce" (garbled) tool: [2O5GFKOCALQ]
+  - RTMX platform: [aRMloPQ7LFM]
+  - Ebook: [Pf9D14N4RhU]
+  - Agency services: [VBdgEyfRUWg]
+- **Out of scope, about getting direct clients**: [_1yLWh1TV2c, qgfMP-FOJt0, BmmgWXI3uRo].
